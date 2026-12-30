@@ -1,0 +1,37 @@
+package inheritance;
+
+
+class Grandfather {
+    int house = 1;
+
+    void displayHouse() {
+        System.out.println("House: " + house);
+    }
+}
+
+class Father extends Grandfather {
+    int car = 1;
+
+    void displayCar() {
+        System.out.println("Car: " + car);
+    }
+}
+
+class son extends Father {
+    int bike = 1;
+
+    void displayBike() {
+        System.out.println("Bike: " + bike);
+    }
+}
+ public class Grandfather_Father_Son { 
+
+    public static void main(String[] args) {
+
+        son s1 = new son();
+
+        s1.displayHouse();
+        s1.displayCar();
+        s1.displayBike();
+    }
+}
